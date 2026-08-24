@@ -1,0 +1,263 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 101
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1902358&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 201
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1902357&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 301
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1902356&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 401
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1902355&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 501
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1902354&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 102
+http://weaseltv.live:80/play/live.php?mac=00:1B:79:F8:9D:FB&stream=1902358&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 202
+http://weaseltv.live:80/play/live.php?mac=00:1B:79:F8:9D:FB&stream=1902357&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 302
+http://weaseltv.live:80/play/live.php?mac=00:1B:79:F8:9D:FB&stream=1902356&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 402
+http://weaseltv.live:80/play/live.php?mac=00:1B:79:F8:9D:FB&stream=1902355&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/PPV/Event.png" group-title="UK| MONOMAX PPV",MonoMax | Event 502
+http://weaseltv.live:80/play/live.php?mac=00:1B:79:F8:9D:FB&stream=1902354&extension=ts
+
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 1.png",┃UK┃ HUB PREMIER 2 4K UHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314088&extension=ts&play_token=OrHNojt78Q
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 1.png",┃UK┃ HUB PREMIER 1 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314077&extension=ts&play_token=rYZAy7jUZN
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 2.png",┃UK┃ HUB PREMIER 2 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314078&extension=ts&play_token=YzZBH7KEmG
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 3.png",┃UK┃ HUB PREMIER 3 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314079&extension=ts&play_token=PMBzI83WpK
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 4.png",┃UK┃ HUB PREMIER 4 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314080&extension=ts&play_token=rRdfheFw9b
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 5.png",┃UK┃ HUB PREMIER 5 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314081&extension=ts&play_token=zeC2URYEZY
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 6.png",┃UK┃ HUB PREMIER 6 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=1314082&extension=ts&play_token=uHS0iPzDsE
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER1.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 1 FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032529&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 2 FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032528&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 2 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032518&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER3.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 3 FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032527&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER4.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 4 FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032526&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER5.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 5 FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032525&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER6.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 6 FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1032524&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER1.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 1 FHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032529&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 2 FHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032528&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 2 UHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032518&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER3.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 3 FHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032527&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER4.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 4 FHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032526&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER5.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 5 FHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032525&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER6.png" group-title="UK| HUB PREMIER PPV",UK| HUB PREMIER 6 FHD
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032524&extension=ts
+
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/USA/sports/fubo sports network.png",┃USA┃ FUBO SPORTS NETWORK 101
+HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:1D:3A:6C&stream=858538&extension=ts&play_token=VyKrdtD1AK
+#EXTINF:-1 tvg-logo="http://103.176.90.95/images/174693.png",┃USA┃ FUBO SPORTS NETWORK 102HD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=174693&extension=ts&play_token=nMnsz1ulcr
+
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png",4K| SKY SPORTS MAIN EVENTS UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1608071&extension=ts&play_token=GxxYFo6syQ
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSMAINEVENT.png",UK| SKY SPORTS MAIN EVENT UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1641636&extension=ts&play_token=qYzyNZsTtS
+#EXTINF:-1 tvg-logo="http://103.176.90.92/images/30496.png",UK| SKY SPORTS MAIN EVENT FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=30496&extension=ts&play_token=wNuHAk8WtJ
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/UKNEW/SKYSPORTSFOOTBALL.png",UK| SKY SPORTS FOOTBALL HD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=83452&extension=ts&play_token=ZIGkwQwB8D
+#EXTINF:-1 tvg-logo="http://103.176.90.92/images/30498.png",UK| SKY SPORTS FOOTBALL FHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=30498&extension=ts&play_token=Og2vSwPYdT
+
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TNT ULTIMATE 4K+ [LIVE-EVENT]
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1595637&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS MAIN EVENTS UHD
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1608071&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| V SPORT+ UHD
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1632123&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| V SPORT UHD/4K
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1749221&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| NOW SPORTS UHD/4K
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948655&extension=ts#EXTINF:-1 tvg
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| NOW SPORTS HK UHD/4K
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948636&extension=ts
+logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| FRANCE 2 FR UHD/4K
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948631&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORT 4K [LIVE-EVENT]
+http://185.80.197.65:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1753227&extension=ts
+
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS MAIN EVENTS UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1608071&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS UHD [EVENT]
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471387&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS 1 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1608068&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS 2 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1608069&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS F1 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1761500&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORTS DARTS UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471382&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TNT ULTIMATE 4K+ [LIVE-EVENT]
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1595637&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TNT SPORTS UHD [EVENT]
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1479591&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ULTRA CINEMA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1479590&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SPORTSNET 360 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1470603&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ESPN UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1481941&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ELEVEN SPORTS 1 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1470618&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ZIGGO SPORT UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1481950&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| OUR SIBERIA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471378&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| V SPORT+ UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1632123&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| KINO UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1470620&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| V SPORT UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1749221&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| YES SPORT 5 UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1749220&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| QUADRO UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1749219&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| DIGI UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1632122&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| TF1 HDR/UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1640379&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| NESN UHD/4K+
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1124351&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| IRIB HDR/UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1640385&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ELEVEN PL UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948662&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ELEVEN SPORTS PL UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948661&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ELEVEN SPORTS 1 UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948660&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| LA 1 UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948659&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| MOVISTAR  LALIGA 2 UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948658&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TRAVEL XP CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948656&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| NOW SPORTS UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948655&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TSN WEST CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948654&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| STINGRAY NOW CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948653&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| STINGRAY FESTIVAL CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948652&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| STINGRAY AMBIANCE CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948651&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SPORTSNET ONE CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948650&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SPORTSNET CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948649&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| REVELTV CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948648&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| INULTRA CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948647&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TSN SENATORS CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948646&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| TSN LEAFS CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948645&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SPORTSNET ONE CA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948644&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ULTRA REX RU UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948643&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ULTRA CINEMA RU UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948642&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| QUADRO RU UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948641&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ODISEA ES UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948640&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| DECASA UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948639&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| OUR SIBERIA RU UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948638&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| KINO RU UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948637&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| NOW SPORTS HK UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948636&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| MUSEUM MULTI UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948634&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| MUSEUM UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948633&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| FRANCE 2 FR UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948631&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SLOW ES UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948630&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| DECASA ES UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948629&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| BEIN UHD/4K NM
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948627&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| NOW SPORTS PREMIER LEAGUE UHD/4K NM
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948624&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| M+ LALIGA TV UHD/4K NM
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948619&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| RAI 1 UHD/4K NM
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1948617&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| THROUGH THE EYES OF A TOURIST UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1774383&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY SPORT 4K [LIVE-EVENT]
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1753227&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4k| ULTRA REX UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1640388&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| LOVE NATURE UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471386&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| MUSEUM UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1632124&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| BLOOMBERG UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1470604&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| CNN UHD 4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1470653&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| COCINA UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471385&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| DECASA UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471384&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| LA 1 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1620282&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| BLOOMBERG+ UHD/4K
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491209&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| QVC UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491207&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| ODISEA UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1471383&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 1 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491180&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 2 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491181&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 3 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491183&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 4 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491184&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 5 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491185&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 6 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491186&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 7 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491187&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 8 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491188&extension=ts
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",4K| SKY PRIMAFILA 9 UHD
+http://103.176.90.140:80/play/live.php?mac=00:1B:79:F9:2A:20&stream=1491189&extension=ts
+
+
